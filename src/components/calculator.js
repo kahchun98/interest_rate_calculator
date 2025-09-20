@@ -40,21 +40,16 @@ function Calculator () {
 
     switch (mode) {
       case 'atMaturity':
-        res = simpleInterestCalculator(principalAmount, parsedRate, term)
+        // Fill in here
         break
       case 'monthly':
-        res = compoundInterestCalculator(principalAmount, parsedRate, term, 12)
+        // Fill in here
         break
       case 'quarterly':
-        res = compoundInterestCalculator(principalAmount, parsedRate, term, 4)
+        // Fill in here
         break
       case 'yearly':
-        // Ensure a year is inserted
-        if (termYear <= 0) {
-          alert('Year must at least be 1')
-          return
-        }
-        res = compoundInterestCalculator(principalAmount, parsedRate, term, 1)
+        // Fill in here
         break
       default:
         console.log('unrecognised mode')
